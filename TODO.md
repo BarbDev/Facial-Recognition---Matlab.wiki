@@ -1,5 +1,8 @@
 # Program
 
+- [ ] générer le 'sparse code' à l'aide du dictionnaire
+    - [ ] choisir un type de sparse code (voir les liens avec tout déjà fait)
+- [ ] ajouter l'extraction des données DCT
 - [x] corrigé erreur (cetait le uint8 -> maintenant uint32, index foiré resté à 255)
 - [x] ajouté a getPatches -> (img, taillePatch, nbrPatch, offset)
 
